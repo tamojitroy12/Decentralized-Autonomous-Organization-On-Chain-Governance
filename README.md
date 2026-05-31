@@ -1,4 +1,4 @@
-# Stellar DAO On-Chain Governance
+# Decentralized Autonomous Organization On-Chain Governance
 
 A complete, working full-stack decentralized application (dApp) on the Stellar network for DAO governance. Token holders can create proposals (title, description, voting deadline) and vote Yes/No using their governance token balance as voting power. The Soroban smart contract tallies votes and allows anyone to mark proposals as Passed or Rejected after the deadline. The frontend provides a clean interface to view active proposals, cast votes, and create new proposals.
 
