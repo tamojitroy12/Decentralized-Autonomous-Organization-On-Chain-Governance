@@ -2,6 +2,10 @@
 
 A complete, working full-stack decentralized application (dApp) on the Stellar network for DAO governance. Token holders can create proposals (title, description, voting deadline) and vote Yes/No using their governance token balance as voting power. The Soroban smart contract tallies votes and allows anyone to mark proposals as Passed or Rejected after the deadline. The frontend provides a clean interface to view active proposals, cast votes, and create new proposals.
 
+## Deployed Contract
+- **Contract ID**: CAKBA4Q6UH6XTUMK5LNUH3IH3XSQ2VCHU5YH6CU6L7GUF42T3VHUABJX
+- **Explorer Link**: [https://stellar.expert/explorer/testnet/contract/CAKBA4Q6UH6XTUMK5LNUH3IH3XSQ2VCHU5YH6CU6L7GUF42T3VHUABJX](https://stellar.expert/explorer/testnet/contract/CAKBA4Q6UH6XTUMK5LNUH3IH3XSQ2VCHU5YH6CU6L7GUF42T3VHUABJX)
+
 ## Tech Stack
 - **Smart Contract**: Rust with Soroban SDK (`soroban-sdk` = "21.0.0")
 - **Frontend**: Next.js 14 (App Router) + TypeScript + Tailwind CSS
@@ -70,7 +74,7 @@ Before the DAO can be used, you must initialize it and mint some governance toke
 ```bash
 # Initialize (replace C... with your Contract ID)
 stellar contract invoke \
-  --id C... \
+  --id CAKBA4Q6UH6XTUMK5LNUH3IH3XSQ2VCHU5YH6CU6L7GUF42T3VHUABJX \
   --source my-key \
   --network testnet \
   -- \
@@ -79,7 +83,7 @@ stellar contract invoke \
 
 # Mint 10,000 tokens to your address
 stellar contract invoke \
-  --id C... \
+  --id CAKBA4Q6UH6XTUMK5LNUH3IH3XSQ2VCHU5YH6CU6L7GUF42T3VHUABJX \
   --source my-key \
   --network testnet \
   -- \
